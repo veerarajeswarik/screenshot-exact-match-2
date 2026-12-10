@@ -1,0 +1,20 @@
+{
+  "source": "github",
+  "source_url": "https://github.com/veerarajeswarik/screenshot-exact-match.git",
+  "capabilities": [
+    { "capability": "application code", "source": "TanStack Start storefront starter, existing data/context/shell and assets", "outcome": "migrate and complete the customer-facing demo storefront", "status": "in_progress", "next_action": "carry existing assets and mock catalog forward, implement remaining pages and interactions" },
+    { "capability": "schema", "source": "none detected", "outcome": "not applicable; user requested a frontend-only demo", "status": "not_applicable", "next_action": "none" },
+    { "capability": "records", "source": "mock product catalog in src/lib/store-data.ts; no database or record export", "outcome": "preserve mock catalog; no live records to import", "status": "in_progress", "next_action": "retain product entries and clearly label illustrative pricing and availability" },
+    { "capability": "auth identities", "source": "no real auth or user export detected", "outcome": "demo-only local sign-in; no identity migration", "status": "not_applicable", "next_action": "keep authentication visibly simulated" },
+    { "capability": "authorization", "source": "none detected", "outcome": "not applicable to the requested frontend demo", "status": "not_applicable", "next_action": "none" },
+    { "capability": "uploaded file bytes", "source": "10 existing product/store images in public/images", "outcome": "preserve and reuse the source assets", "status": "in_progress", "next_action": "carry assets into the project and verify image references" },
+    { "capability": "external providers", "source": "none detected", "outcome": "none to preserve", "status": "not_applicable", "next_action": "none" },
+    { "capability": "public endpoints", "source": "none detected", "outcome": "none to preserve", "status": "not_applicable", "next_action": "none" },
+    { "capability": "callbacks", "source": "none detected", "outcome": "none to preserve", "status": "not_applicable", "next_action": "none" },
+    { "capability": "webhooks", "source": "none detected", "outcome": "none to preserve", "status": "not_applicable", "next_action": "none" },
+    { "capability": "schedules", "source": "none detected", "outcome": "none to preserve", "status": "not_applicable", "next_action": "none" },
+    { "capability": "secrets", "source": "none detected", "outcome": "no secret values or credentials required", "status": "not_applicable", "next_action": "none" },
+    { "capability": "cutover", "source": "no live backend or production commerce service detected", "outcome": "frontend-only continuation; no service cutover", "status": "not_applicable", "next_action": "none" },
+    { "capability": "verification", "source": "current project preview and checks", "outcome": "verify routes, shopping interactions, responsive states and project checks", "status": "pending", "next_action": "test the completed storefront in the running preview" }
+  ]
+}
